@@ -1,4 +1,4 @@
-# Hackathon Mission 1 — The Empathetic Code Reviewer
+The Empathetic Code Reviewer
 
 This project converts blunt code review comments into clear, supportive feedback.  
 It takes a code snippet and review comments as input and produces a Markdown report with:
